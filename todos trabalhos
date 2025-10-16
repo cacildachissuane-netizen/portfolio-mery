@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfólio Completo</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: #f0f2f5;
+}
+
+/* MENU FIXO */
+nav {
+  position: fixed;
+  top:0; left:0;
+  width:100%;
+  background:#1b2a49;
+  display:flex;
+  justify-content:center;
+  padding:15px 0;
+  z-index:1000;
+  box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+nav button {
+  margin:0 10px;
+  padding:10px 20px;
+  border:none;
+  border-radius:8px;
+  background:#4db5ff;
+  color:#fff;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+nav button:hover { background:#3780c4; }
+
+/* BOTÕES GALERIA */
+.btn-link {
+  display:inline-block;
+  margin:10px 5px;
+  padding:10px 15px;
+  background:#4db5ff;
+  color:#fff;
+  border:none;
+  border-radius:8px;
+  font-weight:bold;
+  cursor:pointer;
+  text-decoration:none;
+  transition:0.3s;
+}
+.btn-link:hover { background:#3780c4; }
+
+/* SEÇÕES */
+section { padding:100px 20px 50px; max-width:1100px; margin:0 auto; }
+h1,h2 { text-align:center; color:#1b2a49; }
+
+/* GALERIA */
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", sans-serif;
+            background-color: #e3f2fd;
+            color: #1a237e;
+        }
+
+        header {
+            background-color: #1565c0;
+            color: white;
+            text-align: center;
+            padding: 30px 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.2em;
+            letter-spacing: 1px;
+        }
+
+        nav {
+            background-color: #1e88e5;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 18px;
+            margin: 5px;
+            border-radius: 25px;
+            background-color: #bad7f1;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #0d47a1;
+        }
+
+        section {
+            width: 85%;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 16px;
+            box-shadow: 4px 4px 12px rgba(0,0,0,0.1);
+        }
+
+        section h2 {
+            text-align: center;
+            color: #0d47a1;
+            border-bottom: 3px solid #42a5f5;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .perfil {
+            text-align: center;
+        }
+
+        .perfil img {
+            width: 300px; /* aumentado de 220px */
+            height: auto;
+            border-radius: 50%;
+            border: 5px solid #42a5f5;
+            box-shadow: 3px 3px 10px rgba(0,0,0,0.2);
+        }
+
+        .musica, .video {
+            text-align: center;
+        }
+
+        audio, video {
+            width: 80%;
+            max-width: 700px; /* ligeiro aumento */
+            margin-top: 15px;
+            border-radius: 12px;
+            border: 3px solid #1976d2;
+            background-color: #fafafa;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.15);
+        }
+
+        .musica p, .video p {
+            font-size: 15px;
+            color: #37474f;
+        }
+
+        .galeria {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px; /* mais espaçamento */
+        }
+
+        .album {
+            width: 260px; /* aumentado de 220px */
+            background: linear-gradient(145deg, #ffffff, #f0faff);
+            border-radius: 14px;
+            padding: 14px;
+            box-shadow: 3px 3px 10px rgba(0,0,0,0.15);
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .album:hover {
+            transform: translateY(-5px);
+            box-shadow: 6px 6px 15px rgba(0,0,0,0.25);
+        }
+
+        .album img {
+            width: 240px; 
+            height: 240px; 
+            object-fit: cover;
+            border-radius: 12px;
+            border: 3px solid #1e88e5;
+        }
+
+        .album figcaption {
+            margin-top: 8px;
+            font-weight: bold;
+            color: #0d47a1;
+        }
+
+        .album p {
+            font-size: 13px;
+            color: #37474f;
+            margin-top: 5px;
+        }
+
+        iframe {
+            width: 100%;
+            height: 400px;
+            border: none;
+            border-radius: 12px;
+            box-shadow: 4px 4px 12px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            background-color: #1565c0;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            border-top: 3px solid #42a5f5;
+        }
+    </style>
+
+/* CV */
+ <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: #f0f2f5;
+    }
+
+    .resume {
+      display: flex;
+      max-width: 950px;
+      margin: 20px auto;
+      background: #fff;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    
+    .sidebar {
+      width: 35%;
+      background: #1b2a49;
+      color: #fff;
+      padding: 30px 20px;
+    }
+
+    .sidebar h1 {
+      font-size: 26px;
+      margin-bottom: 5px;
+    }
+    .sidebar h1 span {
+      color: #4db5ff;
+    }
+    .sidebar h2 {
+      font-size: 15px;
+      font-weight: normal;
+      margin-bottom: 20px;
+      color: #cdd9f0;
+    }
+
+    .photo {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid #fff;
+      margin: 0 auto 20px auto;
+    }
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .section {
+      margin-bottom: 25px;
+    }
+    .section h3 {
+      font-size: 14px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      border-left: 4px solid #4db5ff;
+      padding-left: 8px;
+    }
+
+    .sidebar p, .sidebar li {
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .skills .bar {
+      background: #2f3d61;
+      height: 8px;
+      border-radius: 4px;
+      margin: 6px 0;
+      overflow: hidden;
+    }
+    .skills .bar span {
+      display: block;
+      height: 100%;
+      background: #4db5ff;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .contact-item i {
+      margin-right: 8px;
+      color: #4db5ff;
+    }
+    .contact-item a {
+      color: #fff;
+      text-decoration: none;
+    }
+    .contact-item a:hover {
+      text-decoration: underline;
+    }
+
+    
+    .main {
+      width: 65%;
+      padding: 30px;
+    }
+
+    .main h3 {
+      font-size: 16px;
+      text-transform: uppercase;
+      border-bottom: 2px solid #4db5ff;
+      margin-bottom: 15px;
+      padding-bottom: 4px;
+      color: #1b2a49;
+    }
+
+    .item {
+      margin-bottom: 15px;
+    }
+
+    .item .year {
+      font-size: 13px;
+      font-weight: bold;
+      color: #555;
+    }
+    .item .org {
+      font-weight: bold;
+      color: #1b2a49;
+    }
+    .item p {
+      font-size: 14px;
+      margin: 4px 0;
+      color: #333;
+    }
+  </style>
+
+/* FORMULÁRIOS */
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #dce7fe;
+      color: #333;
+    }
+
+    h1, h2 {
+      color: #2c3e50;
+    }
+
+    form {
+      background-color: #fff;
+      padding: 20px;
+      margin-bottom: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    label {
+      display: block;
+      margin: 10px 0 5px;
+    }
+
+    input, select, textarea, button {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+      font-size: 14px;
+    }
+
+    textarea {
+      min-height: 80px;
+      resize: vertical;
+    }
+
+    button {
+      width: auto;
+      background-color: #045890;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      padding: 10px 20px;
+      border-radius: 4px;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #044774;
+    }
+
+    fieldset {
+      margin-bottom: 15px;
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    legend {
+      font-weight: bold;
+    }
+
+    input[type="radio"], input[type="checkbox"] {
+      width: auto;
+      margin-right: 5px;
+    }
+
+    @media (max-width: 600px) {
+      input, select, textarea, button {
+        width: 100%;
+      }
+    }
+  </style>
+
+
+
+<!-- MENU -->
+<nav>
+  <button onclick="document.getElementById('galeria').scrollIntoView({behavior:'smooth'})">Galeria</button>
+  <button onclick="document.getElementById('cv').scrollIntoView({behavior:'smooth'})">Currículo</button>
+  <button onclick="document.getElementById('formularios').scrollIntoView({behavior:'smooth'})">Formulários</button>
+</nav>
+
+<!-- GALERIA -->
+ <section id="galeria">
+<header>
+        <h1>Minha Coleção Multimédia</h1>
+    </header>
+    </section>
+
+   
+    <section id="perfil">
+        <h2>Minha Imagem de Perfil</h2>
+        <div class="perfil">
+            <img src="m.jfif" alt="Imagem de Perfil">
+            <p>Uma imagem que representa minha identidade e essência pessoal.</p>
+        </div>
+    </section>
+
+    
+    <section id="musicas">
+        <h2>Músicas Favoritas</h2>
+        <div class="musica">
+            <audio controls>
+                <source src="Alessia_Cara_-_Here_Original_mix_(mp3.pm).mp3" type="audio/mp3">
+            </audio>
+            <p><b>Alessia Cara – "Here"</b>: Uma canção sobre autenticidade e autoexpressão.</p>
+        </div>
+        <div class="musica">
+            <audio controls>
+                <source src="Murumba-Pitch-ft-George-Lesley-CocoSA-Mashudu-Deep-Kinda-Loving.mp3" type="audio/mp3">
+            </audio>
+            <p><b>Murumba Pitch – "Deep Kinda Loving"</b>: Música suave e relaxante.</p>
+        </div>
+    </section>
+
+    
+    <section id="videos">
+        <h2>Vídeos Pessoais</h2>
+        <div class="video">
+            <video controls>
+                <source src="WhatsApp Video 2025-09-27 at 17.29.02.mp4" type="video/mp4">
+            </video>
+            <p>Momentos especiais registrados em vídeo, cheios de memórias e emoções.</p>
+        </div>
+
+        <div class="video">
+            <video controls>
+                <source src="WhatsApp Video 2025-10-02 at 22.11.52 (1).mp4" type="video/mp4">
+            </video>
+            <p>Um vídeo mais recente, representando fases e conquistas pessoais.</p>
+        </div>
+    </section>
+
+   
+    <section id="albuns">
+        <h2>Meus Álbuns Favoritos</h2>
+        <div class="galeria">
+            <figure class="album">
+                <img src="flat,750x,075,f-pad,750x1000,f8f8f8.jpg" alt="Doechii">
+                <figcaption>Doechii</figcaption>
+                <p>Artista inovadora que mistura rap e soul com autenticidade e energia.</p>
+            </figure>
+            <figure class="album">
+                <img src="R.jpeg" alt="Alessia Cara">
+                <figcaption>Alessia Cara</figcaption>
+                <p>Sua música fala de amor-próprio e de aceitar quem realmente somos.</p>
+            </figure>
+            <figure class="album">
+                <img src="16-Kendrick-Lamar-album.jpg" alt="Kendrick Lamar">
+                <figcaption>Kendrick Lamar</figcaption>
+                <p>Um dos maiores rappers da atualidade, com letras poéticas e sociais.</p>
+            </figure>
+            <figure class="album">
+                <img src="OIP.webp" alt="Bad Bunny">
+                <figcaption>Bad Bunny</figcaption>
+                <p>O artista que revolucionou o reggaeton e trouxe novas batidas ao pop.</p>
+            </figure>
+            <figure class="album">
+                <img src="OIP (1).webp" alt="SZA">
+                <figcaption>SZA</figcaption>
+                <p>Ícone do R&B moderno, com letras sensíveis e muita emoção.</p>
+            </figure>
+            <figure class="album">
+                <img src="tyler-1024x683.jpg" alt="Tyler, The Creator">
+                <figcaption>Tyler, The Creator</figcaption>
+                <p>Artista multifacetado que combina música, arte e moda em seu estilo único.</p>
+            </figure>
+        </div>
+    </section>
+
+     <section id="youtube">
+        <h2>Vídeos do YouTube</h2>
+        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+        <p style="text-align:center; margin-top:10px;">
+            Um clássico da cultura pop que representa alegria e energia atemporal.
+        </p>
+
+        <br>
+
+        <iframe src="https://www.youtube.com/embed/9bZkp7q19f0" allowfullscreen></iframe>
+        <p style="text-align:center; margin-top:10px;">
+            “Gangnam Style” – Um vídeo icônico que marcou a história da internet.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2025 - Criado por Mery Chissuane | Projeto Multimédia</p>
+    </footer>
+</body>
+</html>
+
+<!-- CV -->
+<section id="cv">
+<h1>Currículo</h1>
+  <div class="resume">
+  
+    <aside class="sidebar">
+      <div class="photo">
+        <img src="Foto Chissuane.jpeg" alt="Mery Chissuane" >
+      </div>
+      <h1><span>Mery Armando</span> Chissuane</h1>
+      <h2>Estudante de Programação</h2>
+
+      <div class="section">
+        <h3>Perfil</h3>
+        <p>Sou estudante aplicada e dedicada, apaixonada por tecnologia e inovação. Tenho experiência em Suporte Informático, Redes, Eletricidade Industrial e atualmente foco em Programação. Busco constantemente novos desafios que me permitam aplicar e expandir os meus conhecimentos na área de desenvolvimento de software e sistemas.</p>
+      </div>
+
+      <div class="section skills">
+        <h3>Competências Técnicas</h3>
+        <p>Programação (Java, HTML, CSS, SQL)</p>
+        <div class="bar"><span style="width:75%"></span></div>
+        <p>Suporte Informático</p>
+        <div class="bar"><span style="width:85%"></span></div>
+        <p>Redes e Hardware</p>
+        <div class="bar"><span style="width:70%"></span></div>
+        <p>Eletricidade Industrial</p>
+        <div class="bar"><span style="width:65%"></span></div>
+      </div>
+
+      <div class="section skills">
+        <h3>Competências Pessoais</h3>
+        <ul>
+          <li>Boa comunicação</li>
+          <li>Trabalho em equipe</li>
+          <li>Organização</li>
+          <li>Capacidade de aprendizagem rápida</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h3>Contactos</h3>
+        <div class="contact-item"><i class="fas fa-map-marker-alt"></i> Maputo, Moçambique</div>
+        <div class="contact-item"><i class="fas fa-phone"></i> <a href="tel:+258855079638">+258 855079638</a></div>
+        <div class="contact-item"><i class="fas fa-envelope"></i> <a href="mailto:merychissuane@email.com">merychissuane@email.com</a></div>
+        <div class="contact-item"><i class="fab fa-whatsapp"></i> <a href="https://wa.me/258855079638" target="_blank">WhatsApp</a></div>
+        <div class="contact-item"><i class="fab fa-instagram"></i> <a href="https://instagram.com/teu_usuario" target="_blank">@meryarmandochissuane</a></div>
+      </div>
+
+      <div class="section">
+        <h3>Interesses</h3>
+        <ul>
+          <li><i class="fas fa-laptop-code"></i> Programação Web</li>
+          <li><i class="fas fa-network-wired"></i> Redes de Computadores</li>
+          <li><i class="fas fa-robot"></i> Automação</li>
+          <li><i class="fas fa-lightbulb"></i> Inovação Tecnológica</li>
+          <li><i class="fas fa-book"></i> Aprendizagem Contínua</li>
+        </ul>
+      </div>
+    </aside>
+
+    
+    <main class="main">
+      <div class="edu">
+        <h3>Formação Acadêmica</h3>
+        <div class="item">
+          <div class="year">2025 – Atual</div>
+          <div class="org">Instituto De Transportes e Comunicações</div>
+          <p>3º Ano – Programação (em andamento)<br>
+          
+        </div>
+        <br>
+        <div class="item">
+          <div class="year">2024</div>
+          <div class="org">Instituto De Transportes e Comunicações</div>
+          <p>2º Ano – Suporte Informático<br>
+          Disciplinas principais: Redes de Computadores, Manutenção de Hardware, Administração de Sistemas.</p>
+        </div>
+        <br>
+        <div class="item">
+          <div class="year">2023</div>
+          <div class="org">Instituto De Transportes e Comunicações</div>
+          <p>1º Ano – Eletricidade Industrial<br>
+          Conhecimentos em circuitos elétricos, instalações industriais.</p>
+        </div>
+        <br>
+        <div class="item">
+          <div class="year">Até 2022</div>
+          <div class="org">Ensino Secundário</div>
+          <p>10ª Classe concluída na escola secundaria da zona verde </p>
+          <p>7ªClasse concluída na escola primariada zona verde </p>
+        </div>
+      </div>
+      <br>
+
+      <div class="exp">
+        <h3>Experiência</h3>
+        <div class="item">
+          <div class="year">Projetos Acadêmicos</div>
+          <div class="org">Programação</div>
+          <p>• Criação de programas em CSS eJava menus interativos, operações de arrays e pequenos sistemas escolares.<br>
+          • Desenvolvimento de páginas HTML e pequenos protótipos de websites.<br>
+          • Participação em grupo em projetos de simulação de sistemas de gestão.</p>
+        </div>
+        <br>
+        <div class="item">
+          <div class="org">Suporte Informático</div>
+          <p>• Montagem e manutenção de computadores.<br>
+          • Instalação de softwares e drivers.<br>
+          • Configuração de redes locais (LAN).<br>
+          • Apoio técnico a colegas e professores.</p>
+        </div>
+        <br>
+        <div class="item">
+
+          <div class="org">Eletricidade Industrial</div>
+          <p>• Ligação de circuitos elétricos básicos.<br>
+          • Montagem de quadros elétricos em oficinas escolares.<br>
+          • Manutenção de equipamentos elétricos.</p>
+        </div>
+      </div><br>
+
+      <div class="exp">
+        <h3>Idiomas</h3>
+        <div class="item">
+          <p><b>Português:</b> Bom</p>
+          <p><b>Inglês:</b>  Fluente</p>
+          <p><b>Changana:</b> Fluente</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+</body>
+</html>
+
+    
+
+
+
+<section id="formularios">
+<h1>Formulários</h1>
+
+<form>
+  <h2>1. Exemplos de Inputs</h2>
+  <label>Nome:</label><input type="text" name="nome" placeholder="Digite seu nome">
+  <label>Email:</label><input type="email" name="email" required>
+  <label>Senha:</label><input type="password" name="senha" minlength="6">
+  <label>Data de Nascimento:</label><input type="date" name="nascimento">
+  <label>Currículo:</label><input type="file" name="curriculo" accept=".pdf,.doc,.docx">
+  <button type="submit">Enviar</button>
+</form>
+
+<form>
+  <h2>2. Formulário com Nome e Email</h2>
+  <label>Nome Completo:</label><input type="text" name="nome" required>
+  <label>Email:</label><input type="email" name="email" required>
+  <button type="submit">Enviar</button>
+</form>
+
+<form>
+  <h2>3. Login</h2>
+  <label>Usuário:</label><input type="text" name="usuario" required>
+  <label>Senha:</label><input type="password" name="senha" required>
+  <button type="submit">Login</button>
+</form>
+
+<form>
+  <h2>4. Inscrição em Evento</h2>
+  <label>Nome:</label><input type="text" name="nome" required>
+  <label>Email:</label><input type="email" name="email" required>
+  <label>Telefone:</label><input type="tel" name="telefone" required>
+  <label>Workshop:</label>
+  <select name="workshop">
+    <option>HTML</option>
+    <option>CSS</option>
+    <option>JavaScript</option>
+  </select>
+  <label><input type="checkbox" required> Aceito os termos</label>
+  <button type="submit">Inscrever</button>
+</form>
+
+<form>
+  <h2>5. Candidatura a Emprego</h2>
+  <label>Nome:</label><input type="text" name="nome" required>
+  <label>Email:</label><input type="email" name="email" required>
+  <label>Anos de Experiência:</label><input type="number" name="experiencia" min="0" max="50">
+  <label>Formação:</label><input type="text" name="formacao">
+  <label>Contacto:</label><input type="tel" name="contacto">
+  <label>Hora de Cadastro:</label><input type="time" name="hora">
+  <label>Currículo:</label><input type="file" name="curriculo" accept=".pdf,.doc,.docx">
+  <button type="submit">Enviar</button>
+</form>
+
+<form>
+  <h2>6. Cadastro de Estudantes</h2>
+  <label>Nome:</label><input type="text" name="nome" required>
+  <label>Sexo:</label>
+  <input type="radio" name="sexo" value="M"> Masculino
+  <input type="radio" name="sexo" value="F"> Feminino
+  <label>Email:</label><input type="email" name="email">
+  <label>Hobbies:</label>
+  <input type="checkbox" name="hobby" value="Leitura"> Leitura
+  <input type="checkbox" name="hobby" value="Desporto"> Desporto
+  <input type="checkbox" name="hobby" value="Música"> Música
+  <label>Curso:</label>
+  <select name="curso">
+    <option>Programação</option>
+    <option>Redes</option>
+    <option>Design</option>
+  </select>
+  <label>Profissão:</label><input type="text" name="profissao">
+  <label>Data de Nascimento:</label><input type="date" name="nascimento">
+  <label>Contacto:</label><input type="tel" name="contacto">
+  <label>Hora de Cadastro:</label><input type="time" name="hora">
+  <label>Residência:</label><input type="text" name="residencia">
+  <label>Mensagem:</label><textarea name="mensagem"></textarea>
+  <label><input type="checkbox" required> Aceito os termos</label>
+  <button type="submit">Enviar</button>
+  <button type="reset">Limpar</button>
+</form>
+
+<form>
+  <h2>7. Cadastro de Medicamentos</h2>
+  <label>Nome do Medicamento:</label><input type="text" name="medicamento" required>
+  <label>Categoria:</label>
+  <select name="categoria">
+    <option>Analgésico</option>
+    <option>Antibiótico</option>
+    <option>Vitaminas</option>
+  </select>
+  <label>Validade:</label><input type="date" name="validade">
+  <label>Quantidade:</label><input type="number" name="quantidade">
+  <label>Fornecedor:</label><input type="text" name="fornecedor">
+  <button type="submit">Cadastrar</button>
+  <button type="reset">Cancelar</button>
+</form>
+
+<form>
+  <h2>8. Cadastro de Usuário</h2>
+  <label>Nome:</label><input type="text" name="nome" required minlength="3">
+  <label>Email:</label><input type="email" name="email" required>
+  <label>Senha:</label><input type="password" name="senha" required minlength="6" maxlength="12">
+  <label>Confirme a Senha:</label><input type="password" name="confirmar" required minlength="6" maxlength="12">
+  <button type="submit">Cadastrar</button>
+</form>
+
+<form>
+  <h2>9. Pagamento</h2>
+  <label>Nome no Cartão:</label><input type="text" name="nome" required>
+  <label>Número do Cartão:</label><input type="text" name="numero" pattern="\d{16}" required>
+  <label>Validade:</label><input type="month" name="validade" required>
+  <label>CVV:</label><input type="text" name="cvv" pattern="\d{3}" placeholder="123" required>
+  <button type="submit">Pagar</button>
+</form>
+
+<form>
+  <h2>10. Formulário Multi-etapas</h2>
+  <fieldset>
+    <legend>1. Dados Pessoais</legend>
+    <label>Nome:</label><input type="text" name="nome">
+  </fieldset>
+  <fieldset>
+    <legend>2. Contacto</legend>
+    <label>Email:</label><input type="email" name="email">
+  </fieldset>
+  <fieldset>
+    <legend>3. Confirmação</legend>
+    <p>Revise suas informações antes de enviar.</p>
+  </fieldset>
+  <button type="submit">Concluir</button>
+</form>
+
+<form>
+  <h2>11. Formulário Responsivo</h2>
+  <label>Nome:</label><input type="text" name="nome" required>
+  <label>Email:</label><input type="email" name="email" required>
+  <label>Telefone:</label><input type="tel" name="telefone" required>
+  <label>Idade:</label><input type="number" name="idade" required>
+  <label>Endereço:</label><input type="text" name="endereco" required>
+  <button type="submit">Enviar</button>
+</form>
+
+<form>
+  <h2>12. Cadastro de Professor</h2>
+  <label>Nome:</label><input type="text" name="nome">
+  <label>Email:</label><input type="email" name="email">
+  <label>Disciplina:</label><input type="text" name="disciplina">
+  <label>Foto de Perfil:</label><input type="file" accept="image/*">
+  <button type="submit">Cadastrar</button>
+</form>
+
+<form>
+  <h2>13. Pesquisa de Opinião</h2>
+  <label>Curso:</label>
+  <select>
+    <option>Programação</option>
+    <option>Redes</option>
+    <option>Design</option>
+  </select>
+  <label>Avaliação:</label>
+  <input type="radio" name="avaliacao" value="1"> 1
+  <input type="radio" name="avaliacao" value="2"> 2
+  <input type="radio" name="avaliacao" value="3"> 3
+  <input type="radio" name="avaliacao" value="4"> 4
+  <input type="radio" name="avaliacao" value="5"> 5
+  <label>Gostos:</label>
+  <input type="checkbox" value="Leitura"> Leitura
+  <input type="checkbox" value="Música"> Música
+  <input type="checkbox" value="Desporto"> Desporto
+  <label>Comentário:</label><textarea></textarea>
+  <button type="submit">Enviar</button>
+</form>
+
+</section>
+
+</section>
+
+</body>
+</html>
